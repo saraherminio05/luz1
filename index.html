@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html>
+<body>
+
+<h1>My First JavaScript</h1>
+<p>Here, a JavaScript changes the value of the src (source) attribute of an image.</p>
+
+<script>
+function light(sw) {
+  var pic;
+  if (sw == 0) {
+    pic = "explosao.gif"
+  } else {
+    pic = "bomba.gif"
+  }
+  document.getElementById('myImage').src = pic;
+}
+</script>
+
+<img id="myImage" src="bomba.gif" width="100" height="180">
+
+<p>
+<button type="button" onclick="light(1)">play</button>
+<button type="button" onclick="light(0)">pause</button>
+</p>
+
+</body>
+</html>
